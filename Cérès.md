@@ -22,3 +22,7 @@ De plus, afin de limiter la divergence du système de positionnement (ou après 
 ## Détection
 
 Le système de détection de Cérès utilisera les différents GP2 embarqués. Les GP2 seront utilisés en simple capteurs de présence et non de distance dû à leur précision relativement affectée par l'environnement ambiant. Pour ce faire, un seuil de tension devra être déterminé pour dire si, selon la tension mesurée à la sortie du GP2, un obstacle se trouve sur la trajectoire du dit GP2 ou non.
+
+# Tests
+
+[Test de traction](https://github.com/astralien3000/projet2016/wiki/Test-Traction)
