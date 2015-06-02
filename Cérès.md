@@ -4,8 +4,8 @@
 
 ### Base roulante
 
-Diamètre de roue : 8 cm
-Couple moteur : 6 kg.cm
+- Diamètre de roue : 8 cm
+- Couple moteur : 6 kg.cm
 
 ## Spécifications électroniques
 
